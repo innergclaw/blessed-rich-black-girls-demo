@@ -70,7 +70,7 @@
     }
 
     .nav-inner {
-      min-height: 76px;
+      min-height: 104px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -80,38 +80,16 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 12px;
       text-decoration: none;
+      flex: 1;
     }
 
-    .brand-mark {
-      width: 44px;
-      height: 44px;
-      display: grid;
-      place-items: center;
-      border: 1px solid #111;
-      border-radius: 999px;
-      background: #fff;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1rem;
-      font-weight: 700;
-      letter-spacing: -.04em;
-    }
-
-    .brand strong {
+    .brand-logo {
       display: block;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.05rem;
-      letter-spacing: -.02em;
-    }
-
-    .brand small {
-      display: block;
-      color: var(--muted);
-      font-size: .68rem;
-      font-weight: 800;
-      letter-spacing: .14em;
-      text-transform: uppercase;
+      width: min(660px, 58vw);
+      height: auto;
+      max-height: 78px;
+      object-fit: contain;
     }
 
     .nav-links {
@@ -513,6 +491,11 @@
         padding: 14px 0;
       }
 
+      .brand-logo {
+        width: min(100%, 360px);
+        max-height: none;
+      }
+
       .hero {
         min-height: 0;
         padding: 48px 0 28px;
@@ -544,11 +527,7 @@
   <nav class="nav" aria-label="Primary navigation">
     <div class="wrap nav-inner">
       <a class="brand" href="#top" aria-label="Blessed Rich Black Girls Inc. home">
-        <span class="brand-mark">BR</span>
-        <span>
-          <strong>Blessed Rich Black Girls Inc.</strong>
-          <small>Philadelphia nonprofit</small>
-        </span>
+        <img class="brand-logo" src="assets/brbg-logo.jpg" alt="Blessed Rich Black Girl">
       </a>
       <div class="nav-links">
         <a href="#programs">Programs</a>
